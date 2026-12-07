@@ -1,0 +1,143 @@
+{
+  "files": [
+    {
+      "path": "app/Dockerfile",
+      "sha256": "6b38c24d7a8e57e9ccdbd5511da2919459707b8a260d81da53282e0fb6016e1b"
+    },
+    {
+      "path": "app/export_read_openapi.py",
+      "sha256": "a389f7f86055409097aec9082e8f8764676f46ae97ebd076de1cea00d59f9f0c"
+    },
+    {
+      "path": "app/requirements.txt",
+      "sha256": "f2dcc4c87276926d173a310269a1b3c1338319a15d2c6b3636040d39dabbddc0"
+    },
+    {
+      "path": "app/secretary/__init__.py",
+      "sha256": "fb6effd10abbc5c919796d41eb7ecc79e3f5b9fb0aace08ef16b83d73045b0b9"
+    },
+    {
+      "path": "app/secretary/api.py",
+      "sha256": "d970eb19c5cc885eae0b2acfd14d386388a0ce10ecf2884967cf1d6c29a928a0"
+    },
+    {
+      "path": "app/secretary/channels.py",
+      "sha256": "7e517f615d07ee80bb4b7eef3b70acbdfacd2d4545665a3ffea41553d231c984"
+    },
+    {
+      "path": "app/secretary/cluster_watcher.py",
+      "sha256": "fcab166f88472b57c37075ff6d12d20c60b89cc92814856279b8ad269ba3b39b"
+    },
+    {
+      "path": "app/secretary/delivery_manager.py",
+      "sha256": "4a28bcdb1b722f0538dd78440839c566d5cddee2fd12d0d03cd8ccf6ead34932"
+    },
+    {
+      "path": "app/secretary/graph.py",
+      "sha256": "dc24cf50b9d9e9390a005aac755a532f8cc8bc5d5b2316615689752dca9b866a"
+    },
+    {
+      "path": "app/secretary/interaction.py",
+      "sha256": "a3380adbaeb5f3df8403c7b498f10a913196f322f5f46110e268eaa6bcbd1355"
+    },
+    {
+      "path": "app/secretary/ledger.py",
+      "sha256": "93b2c6e0a34402b3c136434f8bc530c3424d88a62aa997589e52d4cd1c636fe0"
+    },
+    {
+      "path": "app/secretary/model.py",
+      "sha256": "53fbc5b5bf9546fabca8fde46252de125066cf2ffea02468aa5ea327a58a65cc"
+    },
+    {
+      "path": "app/secretary/policy.py",
+      "sha256": "d4f88ef021bf6b32242eda3cc7881739729c81675ed016cdf0248cb6d42d524b"
+    },
+    {
+      "path": "app/secretary/projector.py",
+      "sha256": "b294e6322be535ba51e5c0f9c5afaf0fe53ffedb6fc2f18045246bb1ef14321a"
+    },
+    {
+      "path": "app/secretary/read_contract.py",
+      "sha256": "cc81989db108bd4961773123b32e17f05ebe0fb7bb22f9d30056c53ea7ae738e"
+    },
+    {
+      "path": "app/secretary/register_channels.py",
+      "sha256": "b95107cb453e23f6e471d229840da2cb409c73d7c5a9af9e548d9841395a0d06"
+    },
+    {
+      "path": "app/secretary/restate_services.py",
+      "sha256": "7576f63af55a45215f06ba1998d9c4ffa389f5e76a95b6ce81b020e4364612a8"
+    },
+    {
+      "path": "app/tests/test_alertmanager.py",
+      "sha256": "447bae6964182b3d9bbe736f26131e9fb403d9cd8d928229f4a9cc1c6e844246"
+    },
+    {
+      "path": "app/tests/test_api_health.py",
+      "sha256": "0e99bc2949a283c2f2752a72daa6e5f988755b225337fde6d178f56124a6c445"
+    },
+    {
+      "path": "app/tests/test_cluster_watcher.py",
+      "sha256": "a8454a486341fea9b0a6fe0db9842e84dd3b870f232186bfd17035408238ab7d"
+    },
+    {
+      "path": "app/tests/test_delivery_manager.py",
+      "sha256": "1b6e3e457220a1e0fff0c90cfd3cbdf05ce4d3496535de034d55de026b7fb2bf"
+    },
+    {
+      "path": "app/tests/test_email_channel.py",
+      "sha256": "0e24ee0fc6a792f64ce42f843fab212d03fb4be3d3666f786d30092d26f17c78"
+    },
+    {
+      "path": "app/tests/test_interaction.py",
+      "sha256": "9165ef42365355777660ded3fbc110d1209958598f9f28354162a7223409cb1f"
+    },
+    {
+      "path": "app/tests/test_ledger.py",
+      "sha256": "1aa874b88a0fd8aedf04a1ce7734c561cd6537d49db74c5bb02bec07dda837df"
+    },
+    {
+      "path": "app/tests/test_policy.py",
+      "sha256": "efb4ed4b61e4c1f792384adb9248fe7e274bee0b994ab06fd4e1ecc9e1830ec7"
+    },
+    {
+      "path": "app/tests/test_read_contract.py",
+      "sha256": "b17cee79c36c5a1d1949f2a8750bac7b55e625801f7d29e6b65f206a1135c246"
+    },
+    {
+      "path": "cli/.gitignore",
+      "sha256": "ad8ebeaeb880ec8c2388bbdf361e28d59d1ed0d7ae34a5c0a0e8ba60b7265483"
+    },
+    {
+      "path": "cli/Cargo.lock",
+      "sha256": "e7679935405193f6be6f67b772eef639f31bf72a7533e6b9ab560484356c54e2"
+    },
+    {
+      "path": "cli/Cargo.toml",
+      "sha256": "a0dde79d75b398ec804359916bcf4815171ae856c66dcc03ce45511db6e63143"
+    },
+    {
+      "path": "cli/README.md",
+      "sha256": "6c3d2cdbed677d558bf1c8e5f0b265b610175e0f79a83946ad44506f6ffc16f8"
+    },
+    {
+      "path": "cli/rust-toolchain.toml",
+      "sha256": "c33d1f0b1b8fda448bea32d7dc867aa64947c87169fd9de7122ffccad1dd80f9"
+    },
+    {
+      "path": "cli/spec/openapi.json",
+      "sha256": "02140cce4faf22f4d812f0160ced0265b41cf0276a0e04c392c8c8320ddfaf3e"
+    },
+    {
+      "path": "cli/src/main.rs",
+      "sha256": "50c1022b3fe7f33fa5db77a4c71506da6552fc731390c196d3b281836c040c68"
+    },
+    {
+      "path": "cli/tests/https_process.py",
+      "sha256": "852c3d5d59f1eaec63ba04422455581d416e4233524781f2c95ef98860715fe7"
+    }
+  ],
+  "sourceRepository": "re8ch/service-backend",
+  "sourceRevision": "e08a0bb24dd18beb2422126856bcea5e09c2b326",
+  "sourceRoot": "platform/secretary-system"
+}
