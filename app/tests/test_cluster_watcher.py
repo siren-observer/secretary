@@ -36,3 +36,15 @@ class NodeImpactTest(unittest.TestCase):
                 if state != "True":
                     self.assertEqual(req.call_args.kwargs["body"]["metadata"]["severity"], "info")
                     self.assertTrue(req.call_args.args[0].endswith("/observations"))
+
+
+class RecoveryTest(unittest.TestCase):
+    def test_debounce(self):
+        with patch.object(cluster_watcher, "observe") as record:
+            state = {}
+            for ok in (False, True, False, False, False, False, True, True, True):
+                cluster_watcher.sample(state, "test", ok)
+            self.assertEqual(record.call_count, 2)
+            a, b = record.call_args_list
+            self.assertEqual(a.args[1], b.args[1])
+            self.assertTrue(b.kwargs["recovered"])
